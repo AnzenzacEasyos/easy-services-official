@@ -1,1 +1,28 @@
-# easy-services-official
+# Easy Services Global
+
+Site vitrine bilingue FR/EN et portfolio de l'entreprise. HTML, CSS et JavaScript natifs, sans base de données, serveur applicatif ou dépendance payante.
+
+## Publication Netlify
+
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/AnzenzacEasyos/easy-services-official)
+
+- Branche de production : `main`
+- Répertoire de publication : `.`
+- Commande de build : aucune
+- Configuration : `netlify.toml`
+- Aucune variable d'environnement nécessaire.
+
+Sélectionner le compte Netlify Anzenzac OS et autoriser l'accès GitHub au dépôt existant. Vérifier que le plan choisi est gratuit avant publication. Les limites du plan gratuit restent applicables.
+
+## Maintenance
+
+- `index.html` : structure, coordonnées et formulaire.
+- `styles.css` : identité visuelle et adaptation mobile.
+- `app.js` : catalogue, portfolio, traductions et génération de message WhatsApp.
+- `netlify.toml` : publication et en-têtes de sécurité.
+
+Les projets sans URL confirmée sont présentés comme références, concepts ou projets en développement. Vérifier les liens et autorisations de publication avant mise en ligne. Le formulaire ouvre WhatsApp ; le visiteur confirme lui-même l'envoi.
+
+## Domaine
+
+Le raccordement du domaine personnalisé se fait après publication et vérification de sa disponibilité dans le compte du registrar. Conserver les enregistrements de messagerie (MX, SPF, DKIM et DMARC) existants.
