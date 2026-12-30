@@ -10,23 +10,39 @@
 # https://www.youtube.com/watch?v=QXw3ryva6MI
 # https://www.indiansuperleague.com/schedule-fixtures
 # https://www.indiansuperleague.com/news/new-era-at-kalinga-bibiano-fernandes-juggernauts-host-injury-hit-blasters
+# https://www.wslfootball.com/fixtures/wsl2
+# https://www.wslfootball.com/news/wsl/where-to-watch-the-barclays-women-s-super-league-x7741
+# https://aleagues.com.au/more/where-to-watch-aleagues-overseas/
+# https://aleagues.com.au/listen/
+# https://aleagues.com.au/News/
 nzc-2026-1	NZC	Super Smash · Nouvelle-Zélande	Canterbury Kings – Auckland Aces	1798598700	1798613100	-	Cricket
 nzc-2026-3	NZC	Super Smash · Nouvelle-Zélande	Volts – Wellington Firebirds	1798600800	1798615200	-	Cricket
-bein-xtra-live	beIN SPORTS USA	Chaîne gratuite · selon pays	beIN SPORTS XTRA	1798605900	1798627500	QXw3ryva6MI	Multisport
+aleagues-20261230-0	A-Leagues	Ninja A-League Women · Selon pays	Brisbane Roar – Perth Glory	1798609800	1798620600	-	Football
+bein-xtra-live	beIN SPORTS USA	Chaîne gratuite · selon pays	beIN SPORTS XTRA	1798610174	1798631774	QXw3ryva6MI	Multisport
+aleagues-20261230-1	A-Leagues	Isuzu UTE A-League Men · Selon pays	Brisbane Roar – Perth Glory	1798620000	1798630800	-	Football
 fide-blitz-20261230	FIDE	Championnat du monde de blitz	Phase finale · Istanbul	1798628400	1798650000	-	Échecs
 easl-2026-0	EASL	East Asia Super League	Taoyuan Pauian Pilots – Abra Weavers	1798629000	1798639800	-	Basketball
 jor-20261230-1	Jordan Football	Jordanie · Pro League	Al-Baqa’a – Shabab Al-Ordon	1798635600	1798646400	-	Football
 jor-20261230-2	Jordan Football	Jordanie · Pro League	Al-Faisaly – Al-Salt	1798646400	1798657200	-	Football
 pwhl-2026-0	PWHL	PWHL · Amérique du Nord	Boston Fleet – San Jose Sea Lions	1798686000	1798698600	-	Hockey
+aleagues-20261230-2	A-Leagues	Ninja A-League Women · Selon pays	Central Coast Mariners – Melbourne City	1798694100	1798704900	-	Football
+aleagues-20261230-3	A-Leagues	Isuzu UTE A-League Men · Selon pays	Central Coast Mariners – Melbourne City	1798704000	1798714800	-	Football
 jor-20261231-1	Jordan Football	Jordanie · Pro League	Doqarah – Al-Ramtha	1798718400	1798729200	-	Football
 pwhl-2026-1	PWHL	PWHL · Amérique du Nord	New York Sirens – Seattle Torrent	1798754400	1798767000	-	Hockey
 pwhl-2026-2	PWHL	PWHL · Amérique du Nord	Hamilton Havoc – Minnesota Frost	1798765200	1798777800	-	Hockey
+aleagues-20261230-4	A-Leagues	Isuzu UTE A-League Men · Selon pays	Auckland FC – Adelaide United	1798776000	1798786800	-	Football
+aleagues-20261230-5	A-Leagues	Ninja A-League Women · Selon pays	Newcastle Jets – Wellington Phoenix	1798783200	1798794000	-	Football
+aleagues-20261230-6	A-Leagues	Isuzu UTE A-League Men · Selon pays	Western Sydney Wanderers – Macarthur FC	1798790400	1798801200	-	Football
 nzc-2026-4	NZC	Super Smash · Nouvelle-Zélande	Northern Brave (W) – Auckland Hearts	1798844400	1798858800	-	Cricket
 nzc-2026-6	NZC	Super Smash · Nouvelle-Zélande	Central Hinds – Canterbury Magicians	1798844400	1798858800	-	Cricket
 nzc-2026-5	NZC	Super Smash · Nouvelle-Zélande	Northern Brave (M) – Auckland Aces	1798857900	1798872300	-	Cricket
 nzc-2026-7	NZC	Super Smash · Nouvelle-Zélande	Central Stags – Canterbury Kings	1798857900	1798872300	-	Cricket
+aleagues-20261230-7	A-Leagues	Isuzu UTE A-League Men · Selon pays	Wellington Phoenix – Newcastle Jets	1798862400	1798873200	-	Football
+aleagues-20261230-8	A-Leagues	Ninja A-League Women · Selon pays	Sydney FC – Brisbane Roar	1798869000	1798879800	-	Football
+aleagues-20261230-9	A-Leagues	Isuzu UTE A-League Men · Selon pays	Sydney FC – Brisbane Roar	1798879500	1798890300	-	Football
 pwhl-2026-3	PWHL	PWHL · Amérique du Nord	Ottawa Charge – Boston Fleet	1798909200	1798921800	-	Hockey
 pwhl-2026-4	PWHL	PWHL · Amérique du Nord	New York Sirens – Vancouver Goldeneyes	1798934400	1798947000	-	Hockey
+aleagues-20261230-10	A-Leagues	Isuzu UTE A-League Men · Selon pays	Melbourne Victory – Perth Glory	1798956000	1798966800	-	Football
 easl-2026-1	EASL	East Asia Super League	Taoyuan Pauian Pilots – Hong Kong Eastern	1798967400	1798978200	-	Basketball
 isl-202701-0	Indian Super League	MG Indian Super League	East Bengal FC – Odisha FC	1798975800	1798986600	-	Football
 isl-202701-1	Indian Super League	MG Indian Super League	Bengaluru FC – Kerala Blasters FC	1798984800	1798995600	-	Football
@@ -52,6 +68,12 @@ nzc-2026-17	NZC	Super Smash · Nouvelle-Zélande	Central Stags – Auckland Aces
 nzc-2026-19	NZC	Super Smash · Nouvelle-Zélande	Volts – Northern Brave (M)	1799551200	1799565600	-	Cricket
 isl-202701-6	Indian Super League	MG Indian Super League	Mohun Bagan Super Giant – Kerala Blasters FC	1799580600	1799591400	-	Football
 isl-202701-7	Indian Super League	MG Indian Super League	Sporting Club Delhi – Punjab FC	1799589600	1799600400	-	Football
+wsl2-202701-0	Barclays WSL2	Angleterre · Barclays WSL2	Watford – Southampton	1799589600	1799600400	-	Football
+wsl2-202701-1	Barclays WSL2	Angleterre · Barclays WSL2	Sunderland – Wolverhampton	1799589600	1799600400	-	Football
+wsl2-202701-2	Barclays WSL2	Angleterre · Barclays WSL2	Nottingham Forest – Sheffield United	1799589600	1799600400	-	Football
+wsl2-202701-3	Barclays WSL2	Angleterre · Barclays WSL2	Ipswich Town – Newcastle United	1799589600	1799600400	-	Football
+wsl2-202701-4	Barclays WSL2	Angleterre · Barclays WSL2	Burnley – Durham	1799589600	1799600400	-	Football
+wsl2-202701-5	Barclays WSL2	Angleterre · Barclays WSL2	Bristol City – Leicester City	1799589600	1799600400	-	Football
 isl-202701-8	Indian Super League	MG Indian Super League	East Bengal FC – NorthEast United FC	1799753400	1799764200	-	Football
 isl-202701-9	Indian Super League	MG Indian Super League	Mumbai City FC – Odisha FC	1799762400	1799773200	-	Football
 easl-2026-3	EASL	East Asia Super League	Busan KCC Egis – Nagasaki Velca	1799835000	1799845800	-	Basketball
@@ -79,11 +101,15 @@ nzc-2026-28	NZC	Super Smash · Nouvelle-Zélande	Central Hinds – Northern Brav
 nzc-2026-31	NZC	Super Smash · Nouvelle-Zélande	Wellington Firebirds – Canterbury Kings	1800496800	1800511200	-	Cricket
 nzc-2026-29	NZC	Super Smash · Nouvelle-Zélande	Central Stags – Northern Brave (M)	1800502200	1800516600	-	Cricket
 isl-202701-16	Indian Super League	MG Indian Super League	Punjab FC – NorthEast United FC	1800626400	1800637200	-	Football
+wsl2-202701-6	Barclays WSL2	Angleterre · Barclays WSL2	Nottingham Forest – Sunderland	1800644400	1800655200	-	Football
+wsl2-202701-7	Barclays WSL2	Angleterre · Barclays WSL2	Burnley – Ipswich Town	1800644400	1800655200	-	Football
 isl-202701-17	Indian Super League	MG Indian Super League	Inter Kashi – Bengaluru FC	1800703800	1800714600	-	Football
 isl-202701-18	Indian Super League	MG Indian Super League	Kerala Blasters FC – Mohun Bagan Super Giant	1800712800	1800723600	-	Football
+wsl2-202701-8	Barclays WSL2	Angleterre · Barclays WSL2	Sheffield United – Watford	1800727200	1800738000	-	Football
 nzc-2026-32	NZC	Super Smash · Nouvelle-Zélande	Sparks – Central Hinds	1800745200	1800759600	-	Cricket
 nzc-2026-33	NZC	Super Smash · Nouvelle-Zélande	Volts – Central Stags	1800759600	1800774000	-	Cricket
 isl-202701-19	Indian Super League	MG Indian Super League	East Bengal FC – Chennaiyin FC	1800790200	1800801000	-	Football
+wsl2-202701-9	Barclays WSL2	Angleterre · Barclays WSL2	Durham – Bristol City	1800792000	1800802800	-	Football
 isl-202701-20	Indian Super League	MG Indian Super League	Sporting Club Delhi – Mumbai City FC	1800799200	1800810000	-	Football
 nzc-2026-34	NZC	Super Smash · Nouvelle-Zélande	Wellington Blaze – Auckland Hearts	1800828000	1800842400	-	Cricket
 nzc-2026-35	NZC	Super Smash · Nouvelle-Zélande	Wellington Firebirds – Auckland Aces	1800842400	1800856800	-	Cricket
