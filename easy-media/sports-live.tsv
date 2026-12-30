@@ -29,9 +29,11 @@
 # https://www.youtube.com/channel/UC_kyhuCGhgbur6g7NJ_Nrqw
 # https://starzplay.com/en/sports
 # https://uaeproleague.ae/en/news-and-gallery/adnoc-pro-league-1059
-uae-adnoc-20261230-jazira-baniyas	Abu Dhabi Sports / STARZPLAY	ADNOC Pro League · gratuit selon pays	Al Jazira – Bani Yas	1798645500	1798656300	-	Football
+# https://longisland.gleague.nba.com/
+# https://brooklynse.net/linets/schedule/2026-27/schedule.pdf
+# https://longisland.gleague.nba.com/news/long-island-nets-announce-broadcast-talent-team-for-2026-27-season
 jor-20261230-2	Jordan Football	Jordanie · Pro League	Al-Faisaly – Al-Salt	1798646400	1798657200	-	Football
-bein-xtra-live	beIN SPORTS USA	Chaîne gratuite · selon pays	beIN SPORTS XTRA	1798649940	1798671540	QXw3ryva6MI	Multisport
+bein-xtra-live	beIN SPORTS USA	Chaîne gratuite · selon pays	beIN SPORTS XTRA	1798656960	1798678560	QXw3ryva6MI	Multisport
 pwhl-2026-0	PWHL	PWHL · Amérique du Nord	Boston Fleet – San Jose Sea Lions	1798686000	1798698600	-	Hockey
 aleagues-20261230-2	A-Leagues	Ninja A-League Women · Selon pays	Central Coast Mariners – Melbourne City	1798694100	1798704900	-	Football
 aleagues-20261230-3	A-Leagues	Isuzu UTE A-League Men · Selon pays	Central Coast Mariners – Melbourne City	1798704000	1798714800	-	Football
@@ -79,12 +81,14 @@ nzc-2026-13	NZC	Super Smash · Nouvelle-Zélande	Canterbury Kings – Northern B
 nzc-2026-15	NZC	Super Smash · Nouvelle-Zélande	Volts – Auckland Aces	1799292000	1799306400	-	Cricket
 isl-202701-2	Indian Super League	MG Indian Super League	Punjab FC – Inter Kashi	1799330400	1799341200	-	Football
 isl-202701-3	Indian Super League	MG Indian Super League	Chennaiyin FC – Odisha FC	1799416800	1799427600	-	Football
+nba-g-lin-20270109	NBA G League	NBA G League · Selon pays	Raptors 905 – Long Island Nets	1799452800	1799463600	-	Basketball
 isl-202701-4	Indian Super League	MG Indian Super League	East Bengal FC – FC Goa	1799494200	1799505000	-	Football
 isl-202701-5	Indian Super League	MG Indian Super League	Churchill Brothers SC – Bengaluru FC	1799503200	1799514000	-	Football
 nbb-2027-155	NBB CAIXA	NBB Brésil · selon pays	Pinheiros – UNIFACISA	1799521200	1799532000	-	Basketball
 nbb-2027-156	NBB CAIXA	NBB Brésil · selon pays	Mogi Basquete – Bauru Basket	1799528400	1799539200	-	Basketball
 nzc-2026-16	NZC	Super Smash · Nouvelle-Zélande	Central Hinds – Auckland Hearts	1799535600	1799550000	-	Cricket
 nzc-2026-18	NZC	Super Smash · Nouvelle-Zélande	Sparks – Northern Brave (W)	1799537400	1799551800	-	Cricket
+nba-g-lin-20270110	NBA G League	NBA G League · Selon pays	Raptors 905 – Long Island Nets	1799539200	1799550000	-	Basketball
 nzc-2026-17	NZC	Super Smash · Nouvelle-Zélande	Central Stags – Auckland Aces	1799549100	1799563500	-	Cricket
 nzc-2026-19	NZC	Super Smash · Nouvelle-Zélande	Volts – Northern Brave (M)	1799551200	1799565600	-	Cricket
 isl-202701-6	Indian Super League	MG Indian Super League	Mohun Bagan Super Giant – Kerala Blasters FC	1799580600	1799591400	-	Football
@@ -102,6 +106,7 @@ nbb-2027-160	NBB CAIXA	NBB Brésil · selon pays	São José Basketball – Bauru
 nbb-2027-161	NBB CAIXA	NBB Brésil · selon pays	Mogi Basquete – Sesi Franca	1799708400	1799719200	-	Basketball
 nbb-2027-162	NBB CAIXA	NBB Brésil · selon pays	Pinheiros – Basquete Cearense	1799708400	1799719200	-	Basketball
 nbb-2027-163	NBB CAIXA	NBB Brésil · selon pays	Basket Osasco – UNIFACISA	1799708400	1799719200	-	Basketball
+nba-g-lin-20270112	NBA G League	NBA G League · Selon pays	Grand Rapids Gold – Long Island Nets	1799712000	1799722800	-	Basketball
 isl-202701-8	Indian Super League	MG Indian Super League	East Bengal FC – NorthEast United FC	1799753400	1799764200	-	Football
 isl-202701-9	Indian Super League	MG Indian Super League	Mumbai City FC – Odisha FC	1799762400	1799773200	-	Football
 nbb-2027-164	NBB CAIXA	NBB Brésil · selon pays	Paulistano – Pato Basquete	1799793000	1799803800	-	Basketball
@@ -114,6 +119,7 @@ nbb-2027-168	NBB CAIXA	NBB Brésil · selon pays	São José Basketball – Sesi 
 nbb-2027-169	NBB CAIXA	NBB Brésil · selon pays	Basket Osasco – Basquete Cearense	1799881200	1799892000	-	Basketball
 nzc-2026-22	NZC	Super Smash · Nouvelle-Zélande	Northern Brave (W) – Sparks	1799881200	1799895600	-	Cricket
 nzc-2026-20	NZC	Super Smash · Nouvelle-Zélande	Auckland Hearts – Wellington Blaze	1799883600	1799898000	-	Cricket
+nba-g-lin-20270114	NBA G League	NBA G League · Selon pays	Grand Rapids Gold – Long Island Nets	1799884800	1799895600	-	Basketball
 nzc-2026-23	NZC	Super Smash · Nouvelle-Zélande	Northern Brave (M) – Volts	1799894700	1799909100	-	Cricket
 nzc-2026-21	NZC	Super Smash · Nouvelle-Zélande	Auckland Aces – Wellington Firebirds	1799897100	1799911500	-	Cricket
 isl-202701-10	Indian Super League	MG Indian Super League	Punjab FC – FC Goa	1800012600	1800023400	-	Football
