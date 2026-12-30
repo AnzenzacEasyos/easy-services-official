@@ -8,6 +8,8 @@
 # https://www.nzc.nz/media/fztgg3hm/a3-schedule-2.pdf
 # https://www.nzc.nz/super-smash-round-two-ready/
 # https://www.youtube.com/watch?v=QXw3ryva6MI
+# https://www.indiansuperleague.com/schedule-fixtures
+# https://www.indiansuperleague.com/news/new-era-at-kalinga-bibiano-fernandes-juggernauts-host-injury-hit-blasters
 nzc-2026-1	NZC	Super Smash · Nouvelle-Zélande	Canterbury Kings – Auckland Aces	1798598700	1798613100	-	Cricket
 nzc-2026-3	NZC	Super Smash · Nouvelle-Zélande	Volts – Wellington Firebirds	1798600800	1798615200	-	Cricket
 bein-xtra-live	beIN SPORTS USA	Chaîne gratuite · selon pays	beIN SPORTS XTRA	1798605900	1798627500	QXw3ryva6MI	Multisport
@@ -26,6 +28,8 @@ nzc-2026-7	NZC	Super Smash · Nouvelle-Zélande	Central Stags – Canterbury Kin
 pwhl-2026-3	PWHL	PWHL · Amérique du Nord	Ottawa Charge – Boston Fleet	1798909200	1798921800	-	Hockey
 pwhl-2026-4	PWHL	PWHL · Amérique du Nord	New York Sirens – Vancouver Goldeneyes	1798934400	1798947000	-	Hockey
 easl-2026-1	EASL	East Asia Super League	Taoyuan Pauian Pilots – Hong Kong Eastern	1798967400	1798978200	-	Basketball
+isl-202701-0	Indian Super League	MG Indian Super League	East Bengal FC – Odisha FC	1798975800	1798986600	-	Football
+isl-202701-1	Indian Super League	MG Indian Super League	Bengaluru FC – Kerala Blasters FC	1798984800	1798995600	-	Football
 pwhl-2026-5	PWHL	PWHL · Amérique du Nord	San Jose Sea Lions – Minnesota Frost	1799002800	1799015400	-	Hockey
 pwhl-2026-6	PWHL	PWHL · Amérique du Nord	Vegas Vanguards – Hamilton Havoc	1799006400	1799019000	-	Hockey
 nzc-2026-10	NZC	Super Smash · Nouvelle-Zélande	Wellington Blaze – Northern Brave (W)	1799013600	1799028000	-	Cricket
@@ -38,10 +42,18 @@ nzc-2026-12	NZC	Super Smash · Nouvelle-Zélande	Canterbury Magicians – Northe
 nzc-2026-14	NZC	Super Smash · Nouvelle-Zélande	Sparks – Auckland Hearts	1799278200	1799292600	-	Cricket
 nzc-2026-13	NZC	Super Smash · Nouvelle-Zélande	Canterbury Kings – Northern Brave (M)	1799289900	1799304300	-	Cricket
 nzc-2026-15	NZC	Super Smash · Nouvelle-Zélande	Volts – Auckland Aces	1799292000	1799306400	-	Cricket
+isl-202701-2	Indian Super League	MG Indian Super League	Punjab FC – Inter Kashi	1799330400	1799341200	-	Football
+isl-202701-3	Indian Super League	MG Indian Super League	Chennaiyin FC – Odisha FC	1799416800	1799427600	-	Football
+isl-202701-4	Indian Super League	MG Indian Super League	East Bengal FC – FC Goa	1799494200	1799505000	-	Football
+isl-202701-5	Indian Super League	MG Indian Super League	Churchill Brothers SC – Bengaluru FC	1799503200	1799514000	-	Football
 nzc-2026-16	NZC	Super Smash · Nouvelle-Zélande	Central Hinds – Auckland Hearts	1799535600	1799550000	-	Cricket
 nzc-2026-18	NZC	Super Smash · Nouvelle-Zélande	Sparks – Northern Brave (W)	1799537400	1799551800	-	Cricket
 nzc-2026-17	NZC	Super Smash · Nouvelle-Zélande	Central Stags – Auckland Aces	1799549100	1799563500	-	Cricket
 nzc-2026-19	NZC	Super Smash · Nouvelle-Zélande	Volts – Northern Brave (M)	1799551200	1799565600	-	Cricket
+isl-202701-6	Indian Super League	MG Indian Super League	Mohun Bagan Super Giant – Kerala Blasters FC	1799580600	1799591400	-	Football
+isl-202701-7	Indian Super League	MG Indian Super League	Sporting Club Delhi – Punjab FC	1799589600	1799600400	-	Football
+isl-202701-8	Indian Super League	MG Indian Super League	East Bengal FC – NorthEast United FC	1799753400	1799764200	-	Football
+isl-202701-9	Indian Super League	MG Indian Super League	Mumbai City FC – Odisha FC	1799762400	1799773200	-	Football
 easl-2026-3	EASL	East Asia Super League	Busan KCC Egis – Nagasaki Velca	1799835000	1799845800	-	Basketball
 easl-2026-4	EASL	East Asia Super League	Alvark Tokyo – TSG Ghosthawks	1799835000	1799845800	-	Basketball
 easl-2026-5	EASL	East Asia Super League	Abra Weavers – Ryukyu Golden Kings	1799838600	1799849400	-	Basketball
@@ -49,10 +61,16 @@ nzc-2026-22	NZC	Super Smash · Nouvelle-Zélande	Northern Brave (W) – Sparks	1
 nzc-2026-20	NZC	Super Smash · Nouvelle-Zélande	Auckland Hearts – Wellington Blaze	1799883600	1799898000	-	Cricket
 nzc-2026-23	NZC	Super Smash · Nouvelle-Zélande	Northern Brave (M) – Volts	1799894700	1799909100	-	Cricket
 nzc-2026-21	NZC	Super Smash · Nouvelle-Zélande	Auckland Aces – Wellington Firebirds	1799897100	1799911500	-	Cricket
+isl-202701-10	Indian Super League	MG Indian Super League	Punjab FC – FC Goa	1800012600	1800023400	-	Football
+isl-202701-11	Indian Super League	MG Indian Super League	Odisha FC – Churchill Brothers SC	1800021600	1800032400	-	Football
+isl-202701-12	Indian Super League	MG Indian Super League	Bengaluru FC – Inter Kashi	1800099000	1800109800	-	Football
+isl-202701-13	Indian Super League	MG Indian Super League	Kerala Blasters FC – East Bengal FC	1800108000	1800118800	-	Football
 nzc-2026-26	NZC	Super Smash · Nouvelle-Zélande	Central Hinds – Sparks	1800140400	1800154800	-	Cricket
 nzc-2026-24	NZC	Super Smash · Nouvelle-Zélande	Auckland Hearts – Canterbury Magicians	1800142800	1800157200	-	Cricket
 nzc-2026-27	NZC	Super Smash · Nouvelle-Zélande	Central Stags – Volts	1800153900	1800168300	-	Cricket
 nzc-2026-25	NZC	Super Smash · Nouvelle-Zélande	Auckland Aces – Canterbury Kings	1800156300	1800170700	-	Cricket
+isl-202701-14	Indian Super League	MG Indian Super League	Sporting Club Delhi – Chennaiyin FC	1800185400	1800196200	-	Football
+isl-202701-15	Indian Super League	MG Indian Super League	Mumbai City FC – NorthEast United FC	1800194400	1800205200	-	Football
 easl-2026-6	EASL	East Asia Super League	Nagasaki Velca – Macau Hou Chon	1800439800	1800450600	-	Basketball
 easl-2026-7	EASL	East Asia Super League	Alvark Tokyo – Goyang Sono Skygunners	1800439800	1800450600	-	Basketball
 easl-2026-8	EASL	East Asia Super League	Ryukyu Golden Kings – Taoyuan Pauian Pilots	1800441600	1800452400	-	Basketball
@@ -60,9 +78,18 @@ nzc-2026-30	NZC	Super Smash · Nouvelle-Zélande	Wellington Blaze – Canterbury
 nzc-2026-28	NZC	Super Smash · Nouvelle-Zélande	Central Hinds – Northern Brave (W)	1800488700	1800503100	-	Cricket
 nzc-2026-31	NZC	Super Smash · Nouvelle-Zélande	Wellington Firebirds – Canterbury Kings	1800496800	1800511200	-	Cricket
 nzc-2026-29	NZC	Super Smash · Nouvelle-Zélande	Central Stags – Northern Brave (M)	1800502200	1800516600	-	Cricket
+isl-202701-16	Indian Super League	MG Indian Super League	Punjab FC – NorthEast United FC	1800626400	1800637200	-	Football
+isl-202701-17	Indian Super League	MG Indian Super League	Inter Kashi – Bengaluru FC	1800703800	1800714600	-	Football
+isl-202701-18	Indian Super League	MG Indian Super League	Kerala Blasters FC – Mohun Bagan Super Giant	1800712800	1800723600	-	Football
 nzc-2026-32	NZC	Super Smash · Nouvelle-Zélande	Sparks – Central Hinds	1800745200	1800759600	-	Cricket
 nzc-2026-33	NZC	Super Smash · Nouvelle-Zélande	Volts – Central Stags	1800759600	1800774000	-	Cricket
+isl-202701-19	Indian Super League	MG Indian Super League	East Bengal FC – Chennaiyin FC	1800790200	1800801000	-	Football
+isl-202701-20	Indian Super League	MG Indian Super League	Sporting Club Delhi – Mumbai City FC	1800799200	1800810000	-	Football
 nzc-2026-34	NZC	Super Smash · Nouvelle-Zélande	Wellington Blaze – Auckland Hearts	1800828000	1800842400	-	Cricket
 nzc-2026-35	NZC	Super Smash · Nouvelle-Zélande	Wellington Firebirds – Auckland Aces	1800842400	1800856800	-	Cricket
 easl-2026-9	EASL	East Asia Super League	Taipei Fubon Braves – Busan KCC Egis	1801048200	1801059000	-	Basketball
 easl-2026-10	EASL	East Asia Super League	Abra Weavers – Taoyuan Pauian Pilots	1801307400	1801318200	-	Basketball
+isl-202701-21	Indian Super League	MG Indian Super League	Chennaiyin FC – Mohun Bagan Super Giant	1801308600	1801319400	-	Football
+isl-202701-22	Indian Super League	MG Indian Super League	East Bengal FC – Bengaluru FC	1801317600	1801328400	-	Football
+isl-202701-23	Indian Super League	MG Indian Super League	Odisha FC – Mumbai City FC	1801395000	1801405800	-	Football
+isl-202701-24	Indian Super League	MG Indian Super League	Churchill Brothers SC – Inter Kashi	1801404000	1801414800	-	Football
