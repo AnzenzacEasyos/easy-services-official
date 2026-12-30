@@ -35,6 +35,11 @@
 # https://eurovisionsport.com/en/schedule
 # https://www.biathlon-pokljuka.com/en/world-cup/programme/
 # https://www.biathlon-ruhpolding.de/en/infos/programm/
+# https://www.thepwhl.com/en/schedule
+# https://www.thepwhl.com/en/news/2026/october/02/pwhl-announces-2026-27-regular-season-schedule
+# https://www.thepwhl.com/en/news/2026/september/09/pwhl-and-scripps-sports-announce-national-us-television-partnership-for-2026-27-season
+# https://handball2027.com/en/news/2026-06/match-schedule-2027-mens-handball-world-championship-confirmed
+# https://ran.joyn.de/sports/handball/wm/handball-wm2027-johannes-jogi-bitter-wird-experte-im-ran-team-232883
 pwhl-2026-0	PWHL	PWHL · Amérique du Nord	Boston Fleet – San Jose Sea Lions	1798686000	1798698600	-	Hockey
 aleagues-20261230-2	A-Leagues	Ninja A-League Women · Selon pays	Central Coast Mariners – Melbourne City	1798694100	1798704900	-	Football
 aleagues-20261230-3	A-Leagues	Isuzu UTE A-League Men · Selon pays	Central Coast Mariners – Melbourne City	1798704000	1798714800	-	Football
@@ -81,25 +86,32 @@ nzc-2026-11	NZC	Super Smash · Nouvelle-Zélande	Wellington Firebirds – Northe
 nzc-2026-9	NZC	Super Smash · Nouvelle-Zélande	Auckland Aces – Central Stags	1799033100	1799047500	-	Cricket
 baduk-maxim-20270104	BADUK TV	28e Maxim Coffee Cup · 32e de finale	Shin Jin-seo – Han Seung-joo / Na Hyun – Park Geon-ho	1799056800	1799071200	-	Go
 baduk-maxim-20270105	BADUK TV	28e Maxim Coffee Cup · 32e de finale	Byun Sang-il – Park Jin-sol / Kim Seung-jae – Kim Jeong-hyeon	1799143200	1799157600	-	Go
+pwhl-20270105-detroit-clutch-hamilton-havoc	PWHL	PWHL · Amérique du Nord · selon pays	Detroit Clutch – Hamilton Havoc	1799193600	1799206200	-	Hockey
+pwhl-20270105-ottawa-charge-vancouver-goldeneyes	PWHL	PWHL · Amérique du Nord · selon pays	Ottawa Charge – Vancouver Goldeneyes	1799202600	1799215200	-	Hockey
 easl-2026-2	EASL	East Asia Super League	TSG Ghosthawks – South Gobi Broncos	1799233800	1799244600	-	Basketball
 ibu-20270106-relais-f	Eurovision Sport	Coupe du monde IBU · Ruhpolding · selon pays	Relais femmes 4 x 6 km	1799241300	1799247600	-	Biathlon
 nzc-2026-12	NZC	Super Smash · Nouvelle-Zélande	Canterbury Magicians – Northern Brave (W)	1799276400	1799290800	-	Cricket
 nzc-2026-14	NZC	Super Smash · Nouvelle-Zélande	Sparks – Auckland Hearts	1799278200	1799292600	-	Cricket
+pwhl-20270106-vegas-vanguards-montreal-victoire	PWHL	PWHL · Amérique du Nord · selon pays	Vegas Vanguards – Montréal Victoire	1799280000	1799292600	-	Hockey
 nzc-2026-13	NZC	Super Smash · Nouvelle-Zélande	Canterbury Kings – Northern Brave (M)	1799289900	1799304300	-	Cricket
 nzc-2026-15	NZC	Super Smash · Nouvelle-Zélande	Volts – Auckland Aces	1799292000	1799306400	-	Cricket
 ibu-20270107-relais-h	Eurovision Sport	Coupe du monde IBU · Ruhpolding · selon pays	Relais hommes 4 x 7,5 km	1799327700	1799334900	-	Biathlon
 isl-202701-2	Indian Super League	MG Indian Super League	Punjab FC – Inter Kashi	1799330400	1799341200	-	Football
+pwhl-20270107-vancouver-goldeneyes-toronto-sceptres	PWHL	PWHL · Amérique du Nord · selon pays	Vancouver Goldeneyes – Toronto Sceptres	1799366400	1799379000	-	Hockey
 ibu-20270108-sprint-f	Eurovision Sport	Coupe du monde IBU · Ruhpolding · selon pays	Sprint femmes 7,5 km	1799414100	1799420400	-	Biathlon
 isl-202701-3	Indian Super League	MG Indian Super League	Chennaiyin FC – Odisha FC	1799416800	1799427600	-	Football
 nba-g-lin-20270109	NBA G League	NBA G League · Selon pays	Raptors 905 – Long Island Nets	1799452800	1799463600	-	Basketball
+pwhl-20270108-ottawa-charge-seattle-torrent	PWHL	PWHL · Amérique du Nord · selon pays	Ottawa Charge – Seattle Torrent	1799463600	1799476200	-	Hockey
 isl-202701-4	Indian Super League	MG Indian Super League	East Bengal FC – FC Goa	1799494200	1799505000	-	Football
 ibu-20270109-sprint-h	Eurovision Sport	Coupe du monde IBU · Ruhpolding · selon pays	Sprint hommes 10 km	1799501400	1799508600	-	Biathlon
 isl-202701-5	Indian Super League	MG Indian Super League	Churchill Brothers SC – Bengaluru FC	1799503200	1799514000	-	Football
 nbb-2027-155	NBB CAIXA	NBB Brésil · selon pays	Pinheiros – UNIFACISA	1799521200	1799532000	-	Basketball
+pwhl-20270109-toronto-sceptres-boston-fleet	PWHL	PWHL · Amérique du Nord · selon pays	Toronto Sceptres – Boston Fleet	1799521200	1799533800	-	Hockey
 nbb-2027-156	NBB CAIXA	NBB Brésil · selon pays	Mogi Basquete – Bauru Basket	1799528400	1799539200	-	Basketball
 nzc-2026-16	NZC	Super Smash · Nouvelle-Zélande	Central Hinds – Auckland Hearts	1799535600	1799550000	-	Cricket
 nzc-2026-18	NZC	Super Smash · Nouvelle-Zélande	Sparks – Northern Brave (W)	1799537400	1799551800	-	Cricket
 nba-g-lin-20270110	NBA G League	NBA G League · Selon pays	Raptors 905 – Long Island Nets	1799539200	1799550000	-	Basketball
+pwhl-20270109-detroit-clutch-minnesota-frost	PWHL	PWHL · Amérique du Nord · selon pays	Detroit Clutch – Minnesota Frost	1799539200	1799551800	-	Hockey
 nzc-2026-17	NZC	Super Smash · Nouvelle-Zélande	Central Stags – Auckland Aces	1799549100	1799563500	-	Cricket
 nzc-2026-19	NZC	Super Smash · Nouvelle-Zélande	Volts – Northern Brave (M)	1799551200	1799565600	-	Cricket
 ibu-20270110-poursuite-f	Eurovision Sport	Coupe du monde IBU · Ruhpolding · selon pays	Poursuite femmes 10 km	1799578800	1799584200	-	Biathlon
@@ -115,6 +127,9 @@ wsl2-202701-2	Barclays WSL2	Angleterre · Barclays WSL2	Nottingham Forest – Sh
 wsl2-202701-3	Barclays WSL2	Angleterre · Barclays WSL2	Ipswich Town – Newcastle United	1799589600	1799600400	-	Football
 wsl2-202701-4	Barclays WSL2	Angleterre · Barclays WSL2	Burnley – Durham	1799589600	1799600400	-	Football
 wsl2-202701-5	Barclays WSL2	Angleterre · Barclays WSL2	Bristol City – Leicester City	1799589600	1799600400	-	Football
+pwhl-20270110-hamilton-havoc-new-york-sirens	PWHL	PWHL · Amérique du Nord · selon pays	Hamilton Havoc – New York Sirens	1799607600	1799620200	-	Hockey
+pwhl-20270110-ottawa-charge-vegas-vanguards	PWHL	PWHL · Amérique du Nord · selon pays	Ottawa Charge – Vegas Vanguards	1799618400	1799631000	-	Hockey
+pwhl-20270110-montreal-victoire-seattle-torrent	PWHL	PWHL · Amérique du Nord · selon pays	Montréal Victoire – Seattle Torrent	1799631000	1799643600	-	Hockey
 nbb-2027-160	NBB CAIXA	NBB Brésil · selon pays	São José Basketball – Bauru Basket	1799706600	1799717400	-	Basketball
 nbb-2027-161	NBB CAIXA	NBB Brésil · selon pays	Mogi Basquete – Sesi Franca	1799708400	1799719200	-	Basketball
 nbb-2027-162	NBB CAIXA	NBB Brésil · selon pays	Pinheiros – Basquete Cearense	1799708400	1799719200	-	Basketball
@@ -125,32 +140,47 @@ isl-202701-9	Indian Super League	MG Indian Super League	Mumbai City FC – Odish
 nbb-2027-164	NBB CAIXA	NBB Brésil · selon pays	Paulistano – Pato Basquete	1799793000	1799803800	-	Basketball
 nbb-2027-165	NBB CAIXA	NBB Brésil · selon pays	Itatiaiuçu Cruzeiro Basquete – Ceisc/União Corinthians	1799793000	1799803800	-	Basketball
 nbb-2027-167	NBB CAIXA	NBB Brésil · selon pays	Corinthians – CAIXA/Brasília Basquete	1799794800	1799805600	-	Basketball
+pwhl-20270112-montreal-victoire-vancouver-goldeneyes	PWHL	PWHL · Amérique du Nord · selon pays	Montréal Victoire – Vancouver Goldeneyes	1799805600	1799818200	-	Hockey
 easl-2026-3	EASL	East Asia Super League	Busan KCC Egis – Nagasaki Velca	1799835000	1799845800	-	Basketball
 easl-2026-4	EASL	East Asia Super League	Alvark Tokyo – TSG Ghosthawks	1799835000	1799845800	-	Basketball
 easl-2026-5	EASL	East Asia Super League	Abra Weavers – Ryukyu Golden Kings	1799838600	1799849400	-	Basketball
+ihf-20270113-allemagne-tunisie	ProSieben / Joyn	Mondial IHF masculin · Allemagne · selon pays	Allemagne – Tunisie	1799868600	1799877600	-	Handball
 nbb-2027-168	NBB CAIXA	NBB Brésil · selon pays	São José Basketball – Sesi Franca	1799879400	1799890200	-	Basketball
 nbb-2027-169	NBB CAIXA	NBB Brésil · selon pays	Basket Osasco – Basquete Cearense	1799881200	1799892000	-	Basketball
 nzc-2026-22	NZC	Super Smash · Nouvelle-Zélande	Northern Brave (W) – Sparks	1799881200	1799895600	-	Cricket
 nzc-2026-20	NZC	Super Smash · Nouvelle-Zélande	Auckland Hearts – Wellington Blaze	1799883600	1799898000	-	Cricket
 nba-g-lin-20270114	NBA G League	NBA G League · Selon pays	Grand Rapids Gold – Long Island Nets	1799884800	1799895600	-	Basketball
+pwhl-20270113-new-york-sirens-boston-fleet	PWHL	PWHL · Amérique du Nord · selon pays	New York Sirens – Boston Fleet	1799884800	1799897400	-	Hockey
 nzc-2026-23	NZC	Super Smash · Nouvelle-Zélande	Northern Brave (M) – Volts	1799894700	1799909100	-	Cricket
+pwhl-20270113-vegas-vanguards-san-jose-sea-lions	PWHL	PWHL · Amérique du Nord · selon pays	Vegas Vanguards – San Jose Sea Lions	1799895600	1799908200	-	Hockey
 nzc-2026-21	NZC	Super Smash · Nouvelle-Zélande	Auckland Aces – Wellington Firebirds	1799897100	1799911500	-	Cricket
+pwhl-20270114-hamilton-havoc-seattle-torrent	PWHL	PWHL · Amérique du Nord · selon pays	Hamilton Havoc – Seattle Torrent	1799982000	1799994600	-	Hockey
 isl-202701-10	Indian Super League	MG Indian Super League	Punjab FC – FC Goa	1800012600	1800023400	-	Football
 isl-202701-11	Indian Super League	MG Indian Super League	Odisha FC – Churchill Brothers SC	1800021600	1800032400	-	Football
+ihf-20270115-allemagne-uruguay	ProSieben / Joyn	Mondial IHF masculin · Allemagne · selon pays	Allemagne – Uruguay	1800041400	1800050400	-	Handball
 isl-202701-12	Indian Super League	MG Indian Super League	Bengaluru FC – Inter Kashi	1800099000	1800109800	-	Football
 isl-202701-13	Indian Super League	MG Indian Super League	Kerala Blasters FC – East Bengal FC	1800108000	1800118800	-	Football
 nbb-2027-172	NBB CAIXA	NBB Brésil · selon pays	CAIXA/Brasília Basquete – Itatiaiuçu Cruzeiro Basquete	1800108900	1800119700	-	Basketball
+pwhl-20270116-minnesota-frost-new-york-sirens	PWHL	PWHL · Amérique du Nord · selon pays	Minnesota Frost – New York Sirens	1800118800	1800131400	-	Hockey
+pwhl-20270116-hamilton-havoc-vancouver-goldeneyes	PWHL	PWHL · Amérique du Nord · selon pays	Hamilton Havoc – Vancouver Goldeneyes	1800129600	1800142200	-	Hockey
+pwhl-20270116-seattle-torrent-vegas-vanguards	PWHL	PWHL · Amérique du Nord · selon pays	Seattle Torrent – Vegas Vanguards	1800129600	1800142200	-	Hockey
 nzc-2026-26	NZC	Super Smash · Nouvelle-Zélande	Central Hinds – Sparks	1800140400	1800154800	-	Cricket
 nzc-2026-24	NZC	Super Smash · Nouvelle-Zélande	Auckland Hearts – Canterbury Magicians	1800142800	1800157200	-	Cricket
+pwhl-20270116-montreal-victoire-san-jose-sea-lions	PWHL	PWHL · Amérique du Nord · selon pays	Montréal Victoire – San Jose Sea Lions	1800144000	1800156600	-	Hockey
 nzc-2026-27	NZC	Super Smash · Nouvelle-Zélande	Central Stags – Volts	1800153900	1800168300	-	Cricket
 nzc-2026-25	NZC	Super Smash · Nouvelle-Zélande	Auckland Aces – Canterbury Kings	1800156300	1800170700	-	Cricket
 isl-202701-14	Indian Super League	MG Indian Super League	Sporting Club Delhi – Chennaiyin FC	1800185400	1800196200	-	Football
 isl-202701-15	Indian Super League	MG Indian Super League	Mumbai City FC – NorthEast United FC	1800194400	1800205200	-	Football
+pwhl-20270117-boston-fleet-ottawa-charge	PWHL	PWHL · Amérique du Nord · selon pays	Boston Fleet – Ottawa Charge	1800208800	1800221400	-	Hockey
+ihf-20270117-allemagne-serbie	ProSieben / Joyn	Mondial IHF masculin · Allemagne · selon pays	Allemagne – Serbie	1800214200	1800223200	-	Handball
+pwhl-20270117-detroit-clutch-toronto-sceptres	PWHL	PWHL · Amérique du Nord · selon pays	Detroit Clutch – Toronto Sceptres	1800217800	1800230400	-	Hockey
 nbb-2027-174	NBB CAIXA	NBB Brésil · selon pays	Caxias do Sul Basquete – Flamengo	1800311400	1800322200	-	Basketball
 nbb-2027-175	NBB CAIXA	NBB Brésil · selon pays	Ceisc/União Corinthians – Botafogo	1800311400	1800322200	-	Basketball
 nbb-2027-176	NBB CAIXA	NBB Brésil · selon pays	Basquete Cearense – Mogi Basquete	1800311400	1800322200	-	Basketball
 nbb-2027-177	NBB CAIXA	NBB Brésil · selon pays	UNIFACISA – São José Basketball	1800311400	1800322200	-	Basketball
 nbb-2027-178	NBB CAIXA	NBB Brésil · selon pays	Pato Basquete – Itatiaiuçu Cruzeiro Basquete	1800397800	1800408600	-	Basketball
+pwhl-20270119-minnesota-frost-ottawa-charge	PWHL	PWHL · Amérique du Nord · selon pays	Minnesota Frost – Ottawa Charge	1800403200	1800415800	-	Hockey
+pwhl-20270119-hamilton-havoc-san-jose-sea-lions	PWHL	PWHL · Amérique du Nord · selon pays	Hamilton Havoc – San Jose Sea Lions	1800414000	1800426600	-	Hockey
 easl-2026-6	EASL	East Asia Super League	Nagasaki Velca – Macau Hou Chon	1800439800	1800450600	-	Basketball
 easl-2026-7	EASL	East Asia Super League	Alvark Tokyo – Goyang Sono Skygunners	1800439800	1800450600	-	Basketball
 easl-2026-8	EASL	East Asia Super League	Ryukyu Golden Kings – Taoyuan Pauian Pilots	1800441600	1800452400	-	Basketball
@@ -159,23 +189,37 @@ nbb-2027-180	NBB CAIXA	NBB Brésil · selon pays	Bauru Basket – Corinthians	18
 nbb-2027-181	NBB CAIXA	NBB Brésil · selon pays	Caxias do Sul Basquete – Botafogo	1800484200	1800495000	-	Basketball
 nbb-2027-182	NBB CAIXA	NBB Brésil · selon pays	Ceisc/União Corinthians – Flamengo	1800484200	1800495000	-	Basketball
 nzc-2026-28	NZC	Super Smash · Nouvelle-Zélande	Central Hinds – Northern Brave (W)	1800488700	1800503100	-	Cricket
+pwhl-20270120-montreal-victoire-detroit-clutch	PWHL	PWHL · Amérique du Nord · selon pays	Montréal Victoire – Detroit Clutch	1800489600	1800502200	-	Hockey
 nzc-2026-31	NZC	Super Smash · Nouvelle-Zélande	Wellington Firebirds – Canterbury Kings	1800496800	1800511200	-	Cricket
 nzc-2026-29	NZC	Super Smash · Nouvelle-Zélande	Central Stags – Northern Brave (M)	1800502200	1800516600	-	Cricket
 nbb-2027-183	NBB CAIXA	NBB Brésil · selon pays	Basquete Cearense – São José Basketball	1800570600	1800581400	-	Basketball
+pwhl-20270121-hamilton-havoc-vegas-vanguards	PWHL	PWHL · Amérique du Nord · selon pays	Hamilton Havoc – Vegas Vanguards	1800586800	1800599400	-	Hockey
 isl-202701-16	Indian Super League	MG Indian Super League	Punjab FC – NorthEast United FC	1800626400	1800637200	-	Football
 wsl2-202701-6	Barclays WSL2	Angleterre · Barclays WSL2	Nottingham Forest – Sunderland	1800644400	1800655200	-	Football
 wsl2-202701-7	Barclays WSL2	Angleterre · Barclays WSL2	Burnley – Ipswich Town	1800644400	1800655200	-	Football
+pwhl-20270122-toronto-sceptres-san-jose-sea-lions	PWHL	PWHL · Amérique du Nord · selon pays	Toronto Sceptres – San Jose Sea Lions	1800673200	1800685800	-	Hockey
 isl-202701-17	Indian Super League	MG Indian Super League	Inter Kashi – Bengaluru FC	1800703800	1800714600	-	Football
 isl-202701-18	Indian Super League	MG Indian Super League	Kerala Blasters FC – Mohun Bagan Super Giant	1800712800	1800723600	-	Football
 wsl2-202701-8	Barclays WSL2	Angleterre · Barclays WSL2	Sheffield United – Watford	1800727200	1800738000	-	Football
+pwhl-20270123-boston-fleet-montreal-victoire	PWHL	PWHL · Amérique du Nord · selon pays	Boston Fleet – Montréal Victoire	1800730800	1800743400	-	Hockey
 nzc-2026-32	NZC	Super Smash · Nouvelle-Zélande	Sparks – Central Hinds	1800745200	1800759600	-	Cricket
+pwhl-20270123-detroit-clutch-new-york-sirens	PWHL	PWHL · Amérique du Nord · selon pays	Detroit Clutch – New York Sirens	1800748800	1800761400	-	Hockey
+pwhl-20270123-minnesota-frost-vancouver-goldeneyes	PWHL	PWHL · Amérique du Nord · selon pays	Minnesota Frost – Vancouver Goldeneyes	1800748800	1800761400	-	Hockey
 nzc-2026-33	NZC	Super Smash · Nouvelle-Zélande	Volts – Central Stags	1800759600	1800774000	-	Cricket
 isl-202701-19	Indian Super League	MG Indian Super League	East Bengal FC – Chennaiyin FC	1800790200	1800801000	-	Football
 wsl2-202701-9	Barclays WSL2	Angleterre · Barclays WSL2	Durham – Bristol City	1800792000	1800802800	-	Football
 isl-202701-20	Indian Super League	MG Indian Super League	Sporting Club Delhi – Mumbai City FC	1800799200	1800810000	-	Football
+pwhl-20270124-seattle-torrent-san-jose-sea-lions	PWHL	PWHL · Amérique du Nord · selon pays	Seattle Torrent – San Jose Sea Lions	1800817200	1800829800	-	Hockey
+pwhl-20270124-toronto-sceptres-vegas-vanguards	PWHL	PWHL · Amérique du Nord · selon pays	Toronto Sceptres – Vegas Vanguards	1800824400	1800837000	-	Hockey
 nzc-2026-34	NZC	Super Smash · Nouvelle-Zélande	Wellington Blaze – Auckland Hearts	1800828000	1800842400	-	Cricket
 nzc-2026-35	NZC	Super Smash · Nouvelle-Zélande	Wellington Firebirds – Auckland Aces	1800842400	1800856800	-	Cricket
+pwhl-20270126-boston-fleet-hamilton-havoc	PWHL	PWHL · Amérique du Nord · selon pays	Boston Fleet – Hamilton Havoc	1801008000	1801020600	-	Hockey
 easl-2026-9	EASL	East Asia Super League	Taipei Fubon Braves – Busan KCC Egis	1801048200	1801059000	-	Basketball
+pwhl-20270127-new-york-sirens-ottawa-charge	PWHL	PWHL · Amérique du Nord · selon pays	New York Sirens – Ottawa Charge	1801094400	1801107000	-	Hockey
+pwhl-20270127-san-jose-sea-lions-vegas-vanguards	PWHL	PWHL · Amérique du Nord · selon pays	San Jose Sea Lions – Vegas Vanguards	1801105200	1801117800	-	Hockey
+pwhl-20270128-seattle-torrent-hamilton-havoc	PWHL	PWHL · Amérique du Nord · selon pays	Seattle Torrent – Hamilton Havoc	1801180800	1801193400	-	Hockey
+pwhl-20270128-toronto-sceptres-vancouver-goldeneyes	PWHL	PWHL · Amérique du Nord · selon pays	Toronto Sceptres – Vancouver Goldeneyes	1801189800	1801202400	-	Hockey
+pwhl-20270129-boston-fleet-minnesota-frost	PWHL	PWHL · Amérique du Nord · selon pays	Boston Fleet – Minnesota Frost	1801267200	1801279800	-	Hockey
 easl-2026-10	EASL	East Asia Super League	Abra Weavers – Taoyuan Pauian Pilots	1801307400	1801318200	-	Basketball
 isl-202701-21	Indian Super League	MG Indian Super League	Chennaiyin FC – Mohun Bagan Super Giant	1801308600	1801319400	-	Football
 isl-202701-22	Indian Super League	MG Indian Super League	East Bengal FC – Bengaluru FC	1801317600	1801328400	-	Football
