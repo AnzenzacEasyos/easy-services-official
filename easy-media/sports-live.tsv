@@ -68,8 +68,7 @@
 # https://gleague.nba.com/game/2022600081
 # https://gleague.nba.com/game/okl-vs-sxf-2022600083
 # https://gleague.nba.com/game/aus-vs-sto-2022600086
-nba-g-2022600062	NBA G League	NBA G League · NBA.com gratuit selon pays	Delaware Blue Coats – Cleveland Charge	1798740000	1798750800	-	Basketball
-nba-g-2022600063	NBA G League	NBA G League · NBA.com gratuit selon pays	Motor City Cruise – Maine Celtics	1798740000	1798750800	-	Basketball
+# https://www.thepwhl.com/en/where-to-watch
 nba-g-2022600064	NBA G League	NBA G League · NBA.com gratuit selon pays	Noblesville Boom – Raptors 905	1798743600	1798754400	-	Basketball
 nba-g-2022600065	NBA G League	NBA G League · NBA.com gratuit selon pays	Sioux Falls Skyforce – Rip City Remix	1798747200	1798758000	-	Basketball
 pwhl-2026-1	PWHL	PWHL · Amérique du Nord	New York Sirens – Seattle Torrent	1798754400	1798767000	-	Hockey
@@ -282,5 +281,7 @@ pwhl-20270129-boston-fleet-minnesota-frost	PWHL	PWHL · Amérique du Nord · sel
 easl-2026-10	EASL	East Asia Super League	Abra Weavers – Taoyuan Pauian Pilots	1801307400	1801318200	-	Basketball
 isl-202701-21	Indian Super League	MG Indian Super League	Chennaiyin FC – Mohun Bagan Super Giant	1801308600	1801319400	-	Football
 isl-202701-22	Indian Super League	MG Indian Super League	East Bengal FC – Bengaluru FC	1801317600	1801328400	-	Football
+pwhl-20270130-toronto-sceptres-hamilton-havoc	PWHL	PWHL · Amérique du Nord · selon pays	Toronto Sceptres – Hamilton Havoc	1801335600	1801348200	-	Hockey
+pwhl-20270130-san-jose-sea-lions-detroit-clutch	PWHL	PWHL · Amérique du Nord · selon pays	San Jose Sea Lions – Detroit Clutch	1801353600	1801366200	-	Hockey
 isl-202701-23	Indian Super League	MG Indian Super League	Odisha FC – Mumbai City FC	1801395000	1801405800	-	Football
 isl-202701-24	Indian Super League	MG Indian Super League	Churchill Brothers SC – Inter Kashi	1801404000	1801414800	-	Football
