@@ -69,8 +69,13 @@
 # https://gleague.nba.com/game/okl-vs-sxf-2022600083
 # https://gleague.nba.com/game/aus-vs-sto-2022600086
 # https://www.thepwhl.com/en/where-to-watch
-nba-g-2022600064	NBA G League	NBA G League · NBA.com gratuit selon pays	Noblesville Boom – Raptors 905	1798743600	1798754400	-	Basketball
-nba-g-2022600065	NBA G League	NBA G League · NBA.com gratuit selon pays	Sioux Falls Skyforce – Rip City Remix	1798747200	1798758000	-	Basketball
+# https://assets.fis-ski.com/DB/v2/download/competition-attachment/04ce1602-62dd-4f79-a1ad-c2664f9b9df2.pdf
+# https://watch.fis-ski.com/en/event/ott_event/CKv2VmXMluLOmm3ss0Zee
+# https://watch.fis-ski.com/en/event/ott_event/aI_4WvB4bd0dhFaNTfmqz
+# https://watch.fis-ski.com/en/event/ott_event/KXYN__eOpNijxC6EI6ABb
+# https://watch.fis-ski.com/en/event/ott_event/6PwXARNsle5gbOmbR9wn_
+# https://watch.fis-ski.com/en/event/ott_event/1yaffqW9pV3NRxfJmeCCi
+# https://fis100.fis-ski.com/inside-fis/news/2026-27/fis-world-cup-enters-new-era-of-broadcast-distribution-in-north-america
 pwhl-2026-1	PWHL	PWHL · Amérique du Nord	New York Sirens – Seattle Torrent	1798754400	1798767000	-	Hockey
 pwhl-2026-2	PWHL	PWHL · Amérique du Nord	Hamilton Havoc – Minnesota Frost	1798765200	1798777800	-	Hockey
 nba-g-2022600066	NBA G League	NBA G League · NBA.com gratuit selon pays	Austin Spurs – San Diego Clippers	1798768800	1798779600	-	Basketball
@@ -78,6 +83,7 @@ aleagues-20261230-4	A-Leagues	Isuzu UTE A-League Men · Selon pays	Auckland FC �
 aleagues-20261230-5	A-Leagues	Ninja A-League Women · Selon pays	Newcastle Jets – Wellington Phoenix	1798783200	1798794000	-	Football
 aleagues-20261230-6	A-Leagues	Isuzu UTE A-League Men · Selon pays	Western Sydney Wanderers – Macarthur FC	1798790400	1798801200	-	Football
 baduk-20270101	BADUK TV	Hana Bank Korean Baduk League	Hapcheon – Wonik	1798794000	1798808400	-	Go
+fis-tour-20270101-sprint	FIS TV	Tour de Ski · gratuit selon pays	Les Rousses – Sprint classique, finales	1798809300	1798818300	-	Ski de fond
 fis-4hills-20270101	FIS TV	Tournée des Quatre Tremplins · gratuit selon pays	Garmisch-Partenkirchen – Concours hommes	1798817400	1798828200	-	Saut à ski
 nba-g-2022600067	NBA G League	NBA G League · NBA.com gratuit selon pays	Wisconsin Herd – Laketown Squadron	1798830000	1798840800	-	Basketball
 nzc-2026-4	NZC	Super Smash · Nouvelle-Zélande	Northern Brave (W) – Auckland Hearts	1798844400	1798858800	-	Cricket
@@ -89,14 +95,16 @@ aleagues-20261230-7	A-Leagues	Isuzu UTE A-League Men · Selon pays	Wellington Ph
 aleagues-20261230-8	A-Leagues	Ninja A-League Women · Selon pays	Sydney FC – Brisbane Roar	1798869000	1798879800	-	Football
 aleagues-20261230-9	A-Leagues	Isuzu UTE A-League Men · Selon pays	Sydney FC – Brisbane Roar	1798879500	1798890300	-	Football
 baduk-20270102	BADUK TV	Hana Bank Korean Baduk League	GS Caltex – Hwaseong	1798880400	1798894800	-	Go
+fis-tour-20270102-women	FIS TV	Tour de Ski · gratuit selon pays	Les Rousses – 20 km classique femmes	1798881300	1798888500	-	Ski de fond
 ibu-20270102-sprint-h	Eurovision Sport	Coupe du monde IBU · Pokljuka · selon pays	Sprint hommes 10 km	1798885500	1798892100	-	Biathlon
 ibu-20270102-sprint-f	Eurovision Sport	Coupe du monde IBU · Pokljuka · selon pays	Sprint femmes 7,5 km	1798895400	1798901700	-	Biathlon
+fis-tour-20270102-men	FIS TV	Tour de Ski · gratuit selon pays	Les Rousses – 20 km classique hommes	1798895700	1798902900	-	Ski de fond
 fis-4hills-20270102	FIS TV	Tournée des Quatre Tremplins · gratuit selon pays	Innsbruck – Concours femmes	1798900200	1798911000	-	Saut à ski
 pwhl-2026-3	PWHL	PWHL · Amérique du Nord	Ottawa Charge – Boston Fleet	1798909200	1798921800	-	Hockey
 nba-g-2022600072	NBA G League	NBA G League · NBA.com gratuit selon pays	Wisconsin Herd – Laketown Squadron	1798916400	1798927200	-	Basketball
 nba-g-2022600073	NBA G League	NBA G League · NBA.com gratuit selon pays	Delaware Blue Coats – Cleveland Charge	1798934400	1798945200	-	Basketball
-pwhl-2026-4	PWHL	PWHL · Amérique du Nord	New York Sirens – Vancouver Goldeneyes	1798934400	1798947000	-	Hockey
 nba-g-2022600074	NBA G League	NBA G League · NBA.com gratuit selon pays	Windy City Bulls – Grand Rapids Gold	1798934400	1798945200	-	Basketball
+pwhl-2026-4	PWHL	PWHL · Amérique du Nord	New York Sirens – Vancouver Goldeneyes	1798934400	1798947000	-	Hockey
 nba-g-2022600075	NBA G League	NBA G League · NBA.com gratuit selon pays	Salt Lake City Stars – Iowa Wolves	1798938000	1798948800	-	Basketball
 nba-g-2022600077	NBA G League	NBA G League · NBA.com gratuit selon pays	Valley Suns – Texas Legends	1798938000	1798948800	-	Basketball
 nba-g-2022600078	NBA G League	NBA G League · NBA.com gratuit selon pays	Santa Cruz Warriors – Rio Grande Valley Vipers	1798939800	1798950600	-	Basketball
@@ -105,18 +113,20 @@ baduk-20270103	BADUK TV	Hana Bank Korean Baduk League	Jangseong – Korea Zinc	1
 easl-2026-1	EASL	East Asia Super League	Taoyuan Pauian Pilots – Hong Kong Eastern	1798967400	1798978200	-	Basketball
 ibu-20270103-relais-h	Eurovision Sport	Coupe du monde IBU · Pokljuka · selon pays	Relais hommes 4 x 7,5 km	1798972500	1798979100	-	Biathlon
 isl-202701-0	Indian Super League	MG Indian Super League	East Bengal FC – Odisha FC	1798975800	1798986600	-	Football
+fis-tour-20270103-women	FIS TV	Tour de Ski · gratuit selon pays	Les Rousses – Poursuite 15 km libre femmes	1798978500	1798985700	-	Ski de fond
 ibu-20270103-relais-f	Eurovision Sport	Coupe du monde IBU · Pokljuka · selon pays	Relais femmes 4 x 6 km	1798982100	1798988400	-	Biathlon
 isl-202701-1	Indian Super League	MG Indian Super League	Bengaluru FC – Kerala Blasters FC	1798984800	1798995600	-	Football
+fis-tour-20270103-men	FIS TV	Tour de Ski · gratuit selon pays	Les Rousses – Poursuite 15 km libre hommes	1798986600	1798993800	-	Ski de fond
 fis-4hills-20270103	FIS TV	Tournée des Quatre Tremplins · gratuit selon pays	Innsbruck – Concours hommes	1798990200	1799001000	-	Saut à ski
 pwhl-2026-5	PWHL	PWHL · Amérique du Nord	San Jose Sea Lions – Minnesota Frost	1799002800	1799015400	-	Hockey
-pwhl-2026-6	PWHL	PWHL · Amérique du Nord	Vegas Vanguards – Hamilton Havoc	1799006400	1799019000	-	Hockey
 nba-g-2022600081	NBA G League	NBA G League · NBA.com gratuit selon pays	Osceola Magic – Westchester Knicks	1799006400	1799017200	-	Basketball
+pwhl-2026-6	PWHL	PWHL · Amérique du Nord	Vegas Vanguards – Hamilton Havoc	1799006400	1799019000	-	Hockey
 nba-g-2022600083	NBA G League	NBA G League · NBA.com gratuit selon pays	Oklahoma City Blue – Sioux Falls Skyforce	1799010000	1799020800	-	Basketball
 nba-g-2022600084	NBA G League	NBA G League · NBA.com gratuit selon pays	Greensboro Swarm – Noblesville Boom	1799013600	1799024400	-	Basketball
 nba-g-2022600085	NBA G League	NBA G League · NBA.com gratuit selon pays	Coachella Valley Lakers – Mexico City Capitanes	1799013600	1799024400	-	Basketball
 nzc-2026-10	NZC	Super Smash · Nouvelle-Zélande	Wellington Blaze – Northern Brave (W)	1799013600	1799028000	-	Cricket
-pwhl-2026-7	PWHL	PWHL · Amérique du Nord	Montréal Victoire – Toronto Sceptres	1799017200	1799029800	-	Hockey
 nba-g-2022600086	NBA G League	NBA G League · NBA.com gratuit selon pays	Austin Spurs – Stockton Kings	1799017200	1799028000	-	Basketball
+pwhl-2026-7	PWHL	PWHL · Amérique du Nord	Montréal Victoire – Toronto Sceptres	1799017200	1799029800	-	Hockey
 nzc-2026-8	NZC	Super Smash · Nouvelle-Zélande	Auckland Hearts – Central Hinds	1799019600	1799034000	-	Cricket
 nzc-2026-11	NZC	Super Smash · Nouvelle-Zélande	Wellington Firebirds – Northern Brave (M)	1799028000	1799042400	-	Cricket
 nzc-2026-9	NZC	Super Smash · Nouvelle-Zélande	Auckland Aces – Central Stags	1799033100	1799047500	-	Cricket
