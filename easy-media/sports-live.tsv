@@ -84,9 +84,12 @@
 # https://fikstur.tvf.org.tr/FSW/MjAyNi0yMDI3/Sw==/U1VMVEFOTEFS/Vm9kYWZvbmUgU3VsdGFubGFyIExpZ2k=
 # https://www.youtube.com/channel/UCTgQ8Bfq3AUuo1vWULdvRKw
 # https://fikstur.tvf.org.tr/tvftvyayin
-baduk-20270101	BADUK TV	Hana Bank Korean Baduk League	Hapcheon – Wonik	1798794000	1798808400	-	Go
-fis-tour-20270101-sprint	FIS TV	Tour de Ski · gratuit selon pays	Les Rousses – Sprint classique, finales	1798809300	1798818300	-	Ski de fond
+# https://www.s4c.cymru/en/sport/
+# https://www.s4c.cymru/en/sport/rugby/
+# https://faw.cymru/cymru-leagues/news/s4c-and-bbc-confirm-two-extra-novira-cymru-premier-fixtures-for-live-coverage/
+# https://www.s4c.cymru/en/press/post/s4c-renews-three-year-welsh-domestic-football-agreement
 fis-4hills-20270101	FIS TV	Tournée des Quatre Tremplins · gratuit selon pays	Garmisch-Partenkirchen – Concours hommes	1798817400	1798828200	-	Saut à ski
+cymru-20270101-col-cae	S4C · Sgorio	Cymru Premier · Gratuit selon pays	Colwyn Bay – Caernarfon Town	1798823700	1798834500	-	Football
 nba-g-2022600067	NBA G League	NBA G League · NBA.com gratuit selon pays	Wisconsin Herd – Laketown Squadron	1798830000	1798840800	-	Basketball
 whl-20270101-reg-pa	WHL	WHL · gratuit selon pays	Regina Pats – Prince Albert Raiders	1798840800	1798853400	-	Hockey
 nzc-2026-4	NZC	Super Smash · Nouvelle-Zélande	Northern Brave (W) – Auckland Hearts	1798844400	1798858800	-	Cricket
@@ -102,10 +105,10 @@ tvf-20270102-mke-ankaragucu-t-e-b-golbasi-incek-spor	TVF Voleybol TV	Championnat
 aleagues-20261230-9	A-Leagues	Isuzu UTE A-League Men · Selon pays	Sydney FC – Brisbane Roar	1798879500	1798890300	-	Football
 baduk-20270102	BADUK TV	Hana Bank Korean Baduk League	GS Caltex – Hwaseong	1798880400	1798894800	-	Go
 fis-tour-20270102-women	FIS TV	Tour de Ski · gratuit selon pays	Les Rousses – 20 km classique femmes	1798881300	1798888500	-	Ski de fond
-tvf-sultanlar-20270102-kuz-man	TVF Voleybol TV	Vodafone Sultanlar Ligi · Diffusion annoncée	Kuzeyboru – Manisa Büyükşehir Belediye Spor	1798884000	1798894800	-	Volleyball
-tvf-sultanlar-20270102-thy-afy	TVF Voleybol TV	Vodafone Sultanlar Ligi · Diffusion annoncée	Türk Hava Yolları – Sinnada Hotels Afyon Belediye Yüntaş	1798884000	1798894800	-	Volleyball
 tvf-20270102-caba-spor-ted-ankara-kolejliler	TVF Voleybol TV	Championnat turc · diffusion annoncée	Çaba Spor – TED Ankara Kolejliler	1798884000	1798894800	-	Volleyball
 tvf-20270102-english-time-spor-yedidag-spor	TVF Voleybol TV	Championnat turc · diffusion annoncée	English Time Spor – Yedidağ Spor	1798884000	1798894800	-	Volleyball
+tvf-sultanlar-20270102-kuz-man	TVF Voleybol TV	Vodafone Sultanlar Ligi · Diffusion annoncée	Kuzeyboru – Manisa Büyükşehir Belediye Spor	1798884000	1798894800	-	Volleyball
+tvf-sultanlar-20270102-thy-afy	TVF Voleybol TV	Vodafone Sultanlar Ligi · Diffusion annoncée	Türk Hava Yolları – Sinnada Hotels Afyon Belediye Yüntaş	1798884000	1798894800	-	Volleyball
 ibu-20270102-sprint-h	Eurovision Sport	Coupe du monde IBU · Pokljuka · selon pays	Sprint hommes 10 km	1798885500	1798892100	-	Biathlon
 tvf-20270102-sureyyapasa-dogu-akademi-golcuk-bld-spor	TVF Voleybol TV	Championnat turc · diffusion annoncée	Süreyyapaşa Doğu Akademi – Gölcük Bld. Spor	1798887600	1798898400	-	Volleyball
 tvf-20270102-ankara-barosu-tvf-spor-lisesi	TVF Voleybol TV	Championnat turc · diffusion annoncée	Ankara Barosu – TVF Spor Lisesi	1798894800	1798905600	-	Volleyball
@@ -114,11 +117,13 @@ ibu-20270102-sprint-f	Eurovision Sport	Coupe du monde IBU · Pokljuka · selon p
 fis-tour-20270102-men	FIS TV	Tour de Ski · gratuit selon pays	Les Rousses – 20 km classique hommes	1798895700	1798902900	-	Ski de fond
 tvf-20270102-fenerbahce-medicana-luleburgaz-akademi	TVF Voleybol TV	Championnat turc · diffusion annoncée	Fenerbahçe Medicana – Lüleburgaz Akademi	1798896600	1798907400	-	Volleyball
 fis-4hills-20270102	FIS TV	Tournée des Quatre Tremplins · gratuit selon pays	Innsbruck – Concours femmes	1798900200	1798911000	-	Saut à ski
-tvf-sultanlar-20270102-ilb-zer	TVF Voleybol TV	Vodafone Sultanlar Ligi · Diffusion annoncée	İlbank – Zeren Spor	1798905600	1798916400	-	Volleyball
+s4c-rugby-20270102-rgc-ebb	S4C	Clwb Rygbi · Gratuit selon pays	RGC – Ebbw Vale	1798902600	1798913400	-	Rugby
+tvf-20270102-baskent-zirve-ilbank	TVF Voleybol TV	Championnat turc · diffusion annoncée	Başkent Zirve – İlbank	1798905600	1798916400	-	Volleyball
 tvf-20270102-fenerbahce-medicana-istanbul-anka	TVF Voleybol TV	Championnat turc · diffusion annoncée	Fenerbahçe Medicana – İstanbul Anka	1798905600	1798916400	-	Volleyball
 tvf-20270102-media-first-tek-metal-spo-etimesgut-bld-gelisim	TVF Voleybol TV	Championnat turc · diffusion annoncée	Media First Tek Metal Sportif – Etimesgut Bld. Gelişim	1798905600	1798916400	-	Volleyball
-tvf-20270102-baskent-zirve-ilbank	TVF Voleybol TV	Championnat turc · diffusion annoncée	Başkent Zirve – İlbank	1798905600	1798916400	-	Volleyball
+tvf-sultanlar-20270102-ilb-zer	TVF Voleybol TV	Vodafone Sultanlar Ligi · Diffusion annoncée	İlbank – Zeren Spor	1798905600	1798916400	-	Volleyball
 pwhl-2026-3	PWHL	PWHL · Amérique du Nord	Ottawa Charge – Boston Fleet	1798909200	1798921800	-	Hockey
+s4c-rugby-20270102-car-osp	S4C	United Rugby Championship · Gratuit selon pays	Cardiff – Ospreys	1798911000	1798921800	-	Rugby
 nba-g-2022600072	NBA G League	NBA G League · NBA.com gratuit selon pays	Wisconsin Herd – Laketown Squadron	1798916400	1798927200	-	Basketball
 nba-g-2022600073	NBA G League	NBA G League · NBA.com gratuit selon pays	Delaware Blue Coats – Cleveland Charge	1798934400	1798945200	-	Basketball
 nba-g-2022600074	NBA G League	NBA G League · NBA.com gratuit selon pays	Windy City Bulls – Grand Rapids Gold	1798934400	1798945200	-	Basketball
@@ -132,18 +137,18 @@ whl-20270102-kel-vic	WHL	WHL · gratuit selon pays	Kelowna Rockets – Victoria 
 aleagues-20261230-10	A-Leagues	Isuzu UTE A-League Men · Selon pays	Melbourne Victory – Perth Glory	1798956000	1798966800	-	Football
 baduk-20270103	BADUK TV	Hana Bank Korean Baduk League	Jangseong – Korea Zinc	1798966800	1798981200	-	Go
 easl-2026-1	EASL	East Asia Super League	Taoyuan Pauian Pilots – Hong Kong Eastern	1798967400	1798978200	-	Basketball
-tvf-20270103-fenerbahce-medicana-denizli-buyuksehir-beledi	TVF Voleybol TV	Championnat turc · diffusion annoncée	Fenerbahçe Medicana – Denizli Büyükşehir Belediye Spor	1798970400	1798981200	-	Volleyball
-tvf-20270103-ilbank-07-mega-spor	TVF Voleybol TV	Championnat turc · diffusion annoncée	İlbank – 07 Mega Spor	1798970400	1798981200	-	Volleyball
 tvf-20270103-baskent-besiktaslilar-msa-group-cankiri-birlik-	TVF Voleybol TV	Championnat turc · diffusion annoncée	Başkent Beşiktaşlılar – MSA Group Çankırı Birlik Spor	1798970400	1798981200	-	Volleyball
 tvf-20270103-eryaman-gelisim-cayyolu-sportsa	TVF Voleybol TV	Championnat turc · diffusion annoncée	Eryaman Gelişim – Çayyolu Sportsa	1798970400	1798981200	-	Volleyball
+tvf-20270103-fenerbahce-medicana-denizli-buyuksehir-beledi	TVF Voleybol TV	Championnat turc · diffusion annoncée	Fenerbahçe Medicana – Denizli Büyükşehir Belediye Spor	1798970400	1798981200	-	Volleyball
+tvf-20270103-ilbank-07-mega-spor	TVF Voleybol TV	Championnat turc · diffusion annoncée	İlbank – 07 Mega Spor	1798970400	1798981200	-	Volleyball
 ibu-20270103-relais-h	Eurovision Sport	Coupe du monde IBU · Pokljuka · selon pays	Relais hommes 4 x 7,5 km	1798972500	1798979100	-	Biathlon
 tvf-20270103-dogu-akademi-kuzey-yildizlari-speed-sp	TVF Voleybol TV	Championnat turc · diffusion annoncée	Doğu Akademi – Kuzey Yıldızları Speed Spor	1798974000	1798984800	-	Volleyball
 isl-202701-0	Indian Super League	MG Indian Super League	East Bengal FC – Odisha FC	1798975800	1798986600	-	Football
 tvf-20270103-altinordu-yesilyurt	TVF Voleybol TV	Championnat turc · diffusion annoncée	Altınordu – Yeşilyurt	1798977600	1798988400	-	Volleyball
 fis-tour-20270103-women	FIS TV	Tour de Ski · gratuit selon pays	Les Rousses – Poursuite 15 km libre femmes	1798978500	1798985700	-	Ski de fond
+tvf-20270103-baskent-arma-ahmet-hamdi-tanpinar-orta	TVF Voleybol TV	Championnat turc · diffusion annoncée	Başkent Arma – Ahmet Hamdi Tanpınar Ortaokulu	1798981200	1798992000	-	Volleyball
 tvf-20270103-buyuksehir-belediyesi-ank-merinos-voleybol	TVF Voleybol TV	Championnat turc · diffusion annoncée	Büyükşehir Belediyesi Ankara Spor – Merinos Voleybol	1798981200	1798992000	-	Volleyball
 tvf-20270103-maliye-voleybol-seydisehir-cimnastik-bele	TVF Voleybol TV	Championnat turc · diffusion annoncée	Maliye Voleybol – Seydişehir Cimnastik Belediye Spor	1798981200	1798992000	-	Volleyball
-tvf-20270103-baskent-arma-ahmet-hamdi-tanpinar-orta	TVF Voleybol TV	Championnat turc · diffusion annoncée	Başkent Arma – Ahmet Hamdi Tanpınar Ortaokulu	1798981200	1798992000	-	Volleyball
 ibu-20270103-relais-f	Eurovision Sport	Coupe du monde IBU · Pokljuka · selon pays	Relais femmes 4 x 6 km	1798982100	1798988400	-	Biathlon
 tvf-20270103-altinyurt-marmara-akademi	TVF Voleybol TV	Championnat turc · diffusion annoncée	Altınyurt – Marmara Akademi	1798983000	1798993800	-	Volleyball
 isl-202701-1	Indian Super League	MG Indian Super League	Bengaluru FC – Kerala Blasters FC	1798984800	1798995600	-	Football
@@ -196,9 +201,9 @@ pwhl-20270107-vancouver-goldeneyes-toronto-sceptres	PWHL	PWHL · Amérique du No
 tatasci-20270108	Chess.com Events	Tata Steel Chess India · selon pays	Rapide (rondes 6–9)	1799397000	1799418600	-	Échecs
 ibu-20270108-sprint-f	Eurovision Sport	Coupe du monde IBU · Ruhpolding · selon pays	Sprint femmes 7,5 km	1799414100	1799420400	-	Biathlon
 isl-202701-3	Indian Super League	MG Indian Super League	Chennaiyin FC – Odisha FC	1799416800	1799427600	-	Football
+tvf-20270108-ilbank-media-first-tek-metal-spo	TVF Voleybol TV	Championnat turc · diffusion annoncée	İlbank – Media First Tek Metal Sportif	1799420400	1799431200	-	Volleyball
 tvf-20270108-marmara-akademi-fenerbahce-medicana	TVF Voleybol TV	Championnat turc · diffusion annoncée	Marmara Akademi – Fenerbahçe Medicana	1799420400	1799431200	-	Volleyball
 tvf-20270108-ptt-ankara-dsi	TVF Voleybol TV	Championnat turc · diffusion annoncée	PTT – Ankara DSİ	1799420400	1799431200	-	Volleyball
-tvf-20270108-ilbank-media-first-tek-metal-spo	TVF Voleybol TV	Championnat turc · diffusion annoncée	İlbank – Media First Tek Metal Sportif	1799420400	1799431200	-	Volleyball
 nba-g-lin-20270109	NBA G League	NBA G League · Selon pays	Raptors 905 – Long Island Nets	1799452800	1799463600	-	Basketball
 pwhl-20270108-ottawa-charge-seattle-torrent	PWHL	PWHL · Amérique du Nord · selon pays	Ottawa Charge – Seattle Torrent	1799463600	1799476200	-	Hockey
 whl-20270108-kel-van	WHL	WHL · gratuit selon pays	Kelowna Rockets – Vancouver Giants	1799463900	1799476500	-	Hockey
@@ -307,6 +312,7 @@ wsl2-202701-7	Barclays WSL2	Angleterre · Barclays WSL2	Burnley – Ipswich Town
 pwhl-20270122-toronto-sceptres-san-jose-sea-lions	PWHL	PWHL · Amérique du Nord · selon pays	Toronto Sceptres – San Jose Sea Lions	1800673200	1800685800	-	Hockey
 isl-202701-17	Indian Super League	MG Indian Super League	Inter Kashi – Bengaluru FC	1800703800	1800714600	-	Football
 isl-202701-18	Indian Super League	MG Indian Super League	Kerala Blasters FC – Mohun Bagan Super Giant	1800712800	1800723600	-	Football
+cymru-20270123-cae-car	S4C · Sgorio	Cymru Premier · Gratuit selon pays	Caernarfon Town – Cardiff Met	1800724500	1800735300	-	Football
 wsl2-202701-8	Barclays WSL2	Angleterre · Barclays WSL2	Sheffield United – Watford	1800727200	1800738000	-	Football
 pwhl-20270123-boston-fleet-montreal-victoire	PWHL	PWHL · Amérique du Nord · selon pays	Boston Fleet – Montréal Victoire	1800730800	1800743400	-	Hockey
 nzc-2026-32	NZC	Super Smash · Nouvelle-Zélande	Sparks – Central Hinds	1800745200	1800759600	-	Cricket
