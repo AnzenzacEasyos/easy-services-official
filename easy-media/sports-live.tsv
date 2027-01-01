@@ -76,8 +76,11 @@
 # https://watch.fis-ski.com/en/event/ott_event/6PwXARNsle5gbOmbR9wn_
 # https://watch.fis-ski.com/en/event/ott_event/1yaffqW9pV3NRxfJmeCCi
 # https://fis100.fis-ski.com/inside-fis/news/2026-27/fis-world-cup-enters-new-era-of-broadcast-distribution-in-north-america
-pwhl-2026-2	PWHL	PWHL · Amérique du Nord	Hamilton Havoc – Minnesota Frost	1798765200	1798777800	-	Hockey
-nba-g-2022600066	NBA G League	NBA G League · NBA.com gratuit selon pays	Austin Spurs – San Diego Clippers	1798768800	1798779600	-	Basketball
+# https://chl.ca/whl-rockets/article/jan-1-2-2027-weekend-preview/
+# https://chl.ca/whl-rockets/article/dec-29-2026-game-recap
+# https://chl.ca/whl-pats/article/preview-pats-close-out-2026-home-schedule-against-wheat-kings
+# https://chl.ca/whl-giants/article/preview-giants-return-from-break-with-matinee-against-blazers/
+# https://chl.ca/whl/article/western-hockey-league-launches-2026-27-season-tonight/
 aleagues-20261230-4	A-Leagues	Isuzu UTE A-League Men · Selon pays	Auckland FC – Adelaide United	1798776000	1798786800	-	Football
 aleagues-20261230-5	A-Leagues	Ninja A-League Women · Selon pays	Newcastle Jets – Wellington Phoenix	1798783200	1798794000	-	Football
 aleagues-20261230-6	A-Leagues	Isuzu UTE A-League Men · Selon pays	Western Sydney Wanderers – Macarthur FC	1798790400	1798801200	-	Football
@@ -85,9 +88,12 @@ baduk-20270101	BADUK TV	Hana Bank Korean Baduk League	Hapcheon – Wonik	1798794
 fis-tour-20270101-sprint	FIS TV	Tour de Ski · gratuit selon pays	Les Rousses – Sprint classique, finales	1798809300	1798818300	-	Ski de fond
 fis-4hills-20270101	FIS TV	Tournée des Quatre Tremplins · gratuit selon pays	Garmisch-Partenkirchen – Concours hommes	1798817400	1798828200	-	Saut à ski
 nba-g-2022600067	NBA G League	NBA G League · NBA.com gratuit selon pays	Wisconsin Herd – Laketown Squadron	1798830000	1798840800	-	Basketball
+whl-20270101-reg-pa	WHL	WHL · gratuit selon pays	Regina Pats – Prince Albert Raiders	1798840800	1798853400	-	Hockey
 nzc-2026-4	NZC	Super Smash · Nouvelle-Zélande	Northern Brave (W) – Auckland Hearts	1798844400	1798858800	-	Cricket
 nzc-2026-6	NZC	Super Smash · Nouvelle-Zélande	Central Hinds – Canterbury Magicians	1798844400	1798858800	-	Cricket
 nba-g-2022600069	NBA G League	NBA G League · NBA.com gratuit selon pays	Windy City Bulls – Grand Rapids Gold	1798848000	1798858800	-	Basketball
+whl-20270101-kam-kel	WHL	WHL · gratuit selon pays	Kamloops Blazers – Kelowna Rockets	1798848000	1798860600	-	Hockey
+whl-20270101-pgc-van	WHL	WHL · gratuit selon pays	Prince George Cougars – Vancouver Giants	1798848000	1798860600	-	Hockey
 nzc-2026-5	NZC	Super Smash · Nouvelle-Zélande	Northern Brave (M) – Auckland Aces	1798857900	1798872300	-	Cricket
 nzc-2026-7	NZC	Super Smash · Nouvelle-Zélande	Central Stags – Canterbury Kings	1798857900	1798872300	-	Cricket
 aleagues-20261230-7	A-Leagues	Isuzu UTE A-League Men · Selon pays	Wellington Phoenix – Newcastle Jets	1798862400	1798873200	-	Football
@@ -106,7 +112,10 @@ nba-g-2022600074	NBA G League	NBA G League · NBA.com gratuit selon pays	Windy C
 pwhl-2026-4	PWHL	PWHL · Amérique du Nord	New York Sirens – Vancouver Goldeneyes	1798934400	1798947000	-	Hockey
 nba-g-2022600075	NBA G League	NBA G League · NBA.com gratuit selon pays	Salt Lake City Stars – Iowa Wolves	1798938000	1798948800	-	Basketball
 nba-g-2022600077	NBA G League	NBA G League · NBA.com gratuit selon pays	Valley Suns – Texas Legends	1798938000	1798948800	-	Basketball
+whl-20270102-pa-reg	WHL	WHL · gratuit selon pays	Prince Albert Raiders – Regina Pats	1798938000	1798950600	-	Hockey
 nba-g-2022600078	NBA G League	NBA G League · NBA.com gratuit selon pays	Santa Cruz Warriors – Rio Grande Valley Vipers	1798939800	1798950600	-	Basketball
+whl-20270102-pgc-van	WHL	WHL · gratuit selon pays	Prince George Cougars – Vancouver Giants	1798941600	1798954200	-	Hockey
+whl-20270102-kel-vic	WHL	WHL · gratuit selon pays	Kelowna Rockets – Victoria Royals	1798941900	1798954500	-	Hockey
 aleagues-20261230-10	A-Leagues	Isuzu UTE A-League Men · Selon pays	Melbourne Victory – Perth Glory	1798956000	1798966800	-	Football
 baduk-20270103	BADUK TV	Hana Bank Korean Baduk League	Jangseong – Korea Zinc	1798966800	1798981200	-	Go
 easl-2026-1	EASL	East Asia Super League	Taoyuan Pauian Pilots – Hong Kong Eastern	1798967400	1798978200	-	Basketball
@@ -163,6 +172,7 @@ ibu-20270108-sprint-f	Eurovision Sport	Coupe du monde IBU · Ruhpolding · selon
 isl-202701-3	Indian Super League	MG Indian Super League	Chennaiyin FC – Odisha FC	1799416800	1799427600	-	Football
 nba-g-lin-20270109	NBA G League	NBA G League · Selon pays	Raptors 905 – Long Island Nets	1799452800	1799463600	-	Basketball
 pwhl-20270108-ottawa-charge-seattle-torrent	PWHL	PWHL · Amérique du Nord · selon pays	Ottawa Charge – Seattle Torrent	1799463600	1799476200	-	Hockey
+whl-20270108-kel-van	WHL	WHL · gratuit selon pays	Kelowna Rockets – Vancouver Giants	1799463900	1799476500	-	Hockey
 tatasci-20270109	Chess.com Events	Tata Steel Chess India · selon pays	Blitz (rondes 1–9)	1799487000	1799497800	-	Échecs
 isl-202701-4	Indian Super League	MG Indian Super League	East Bengal FC – FC Goa	1799494200	1799505000	-	Football
 ibu-20270109-sprint-h	Eurovision Sport	Coupe du monde IBU · Ruhpolding · selon pays	Sprint hommes 10 km	1799501400	1799508600	-	Biathlon
@@ -174,6 +184,7 @@ nzc-2026-16	NZC	Super Smash · Nouvelle-Zélande	Central Hinds – Auckland Hear
 nzc-2026-18	NZC	Super Smash · Nouvelle-Zélande	Sparks – Northern Brave (W)	1799537400	1799551800	-	Cricket
 nba-g-lin-20270110	NBA G League	NBA G League · Selon pays	Raptors 905 – Long Island Nets	1799539200	1799550000	-	Basketball
 pwhl-20270109-detroit-clutch-minnesota-frost	PWHL	PWHL · Amérique du Nord · selon pays	Detroit Clutch – Minnesota Frost	1799539200	1799551800	-	Hockey
+whl-20270109-kel-pgc	WHL	WHL · gratuit selon pays	Kelowna Rockets – Prince George Cougars	1799546700	1799559300	-	Hockey
 nzc-2026-17	NZC	Super Smash · Nouvelle-Zélande	Central Stags – Auckland Aces	1799549100	1799563500	-	Cricket
 nzc-2026-19	NZC	Super Smash · Nouvelle-Zélande	Volts – Northern Brave (M)	1799551200	1799565600	-	Cricket
 tatasci-20270110	Chess.com Events	Tata Steel Chess India · selon pays	Blitz (rondes 10–18)	1799573400	1799586000	-	Échecs
