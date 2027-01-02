@@ -24,8 +24,7 @@
 # https://gleague.nba.com/game/wis-vs-ltn-2022600067
 # https://gleague.nba.com/game/wcb-vs-grg-2022600069
 # https://aleagues.com.au/news/ins-and-outs-mw-10-sydney-fc-shotstopper-returns-in-huge-boost/
-aleagues-20261230-7	A-Leagues	Isuzu UTE A-League Men · Selon pays	Wellington Phoenix – Newcastle Jets	1798862400	1798873200	-
-aleagues-20261230-8	A-Leagues	Ninja A-League Women · Selon pays	Sydney FC – Brisbane Roar	1798869000	1798879800	-
+# https://aleagues.com.au/news/a-leagues-expands-football-coverage-with-sen-radio-broadcast-agreement/
 aleagues-w-20270102-can-mvc	A-Leagues	Ninja A-League Women · Selon pays	Canberra United – Melbourne Victory	1798869600	1798880400	-
 aleagues-w-20270102-wsw-ade	A-Leagues	Ninja A-League Women · Selon pays	Western Sydney Wanderers – Adelaide United	1798873200	1798884000	-
 aleagues-20261230-9	A-Leagues	Isuzu UTE A-League Men · Selon pays	Sydney FC – Brisbane Roar	1798879500	1798890300	-
@@ -46,8 +45,10 @@ wsl2-202701-4	Barclays WSL2	Angleterre · Barclays WSL2	Burnley – Durham	17995
 wsl2-202701-5	Barclays WSL2	Angleterre · Barclays WSL2	Bristol City – Leicester City	1799589600	1799600400	-
 isl-202701-8	Indian Super League	MG Indian Super League	East Bengal FC – NorthEast United FC	1799753400	1799764200	-
 isl-202701-9	Indian Super League	MG Indian Super League	Mumbai City FC – Odisha FC	1799762400	1799773200	-
+aleagues-men-20270115-mvc-akl	A-Leagues	Isuzu UTE A-League Men · Selon pays	Melbourne Victory – Auckland FC	1800002400	1800013200	-
 isl-202701-10	Indian Super League	MG Indian Super League	Punjab FC – FC Goa	1800012600	1800023400	-
 isl-202701-11	Indian Super League	MG Indian Super League	Odisha FC – Churchill Brothers SC	1800021600	1800032400	-
+aleagues-men-20270116-syd-new	A-Leagues	Isuzu UTE A-League Men · Selon pays	Sydney FC – Newcastle Jets	1800088800	1800099600	-
 isl-202701-12	Indian Super League	MG Indian Super League	Bengaluru FC – Inter Kashi	1800099000	1800109800	-
 isl-202701-13	Indian Super League	MG Indian Super League	Kerala Blasters FC – East Bengal FC	1800108000	1800118800	-
 isl-202701-14	Indian Super League	MG Indian Super League	Sporting Club Delhi – Chennaiyin FC	1800185400	1800196200	-
@@ -61,6 +62,8 @@ wsl2-202701-8	Barclays WSL2	Angleterre · Barclays WSL2	Sheffield United – Wat
 isl-202701-19	Indian Super League	MG Indian Super League	East Bengal FC – Chennaiyin FC	1800790200	1800801000	-
 wsl2-202701-9	Barclays WSL2	Angleterre · Barclays WSL2	Durham – Bristol City	1800792000	1800802800	-
 isl-202701-20	Indian Super League	MG Indian Super League	Sporting Club Delhi – Mumbai City FC	1800799200	1800810000	-
+aleagues-men-20270126-mvc-syd	A-Leagues	Isuzu UTE A-League Men · Selon pays	Melbourne Victory – Sydney FC	1800943200	1800954000	-
+aleagues-men-20270130-wsw-syd	A-Leagues	Isuzu UTE A-League Men · Selon pays	Western Sydney Wanderers – Sydney FC	1801298400	1801309200	-
 isl-202701-21	Indian Super League	MG Indian Super League	Chennaiyin FC – Mohun Bagan Super Giant	1801308600	1801319400	-
 isl-202701-22	Indian Super League	MG Indian Super League	East Bengal FC – Bengaluru FC	1801317600	1801328400	-
 isl-202701-23	Indian Super League	MG Indian Super League	Odisha FC – Mumbai City FC	1801395000	1801405800	-
